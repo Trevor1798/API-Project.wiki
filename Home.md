@@ -5,28 +5,28 @@ Welcome to the API-Project wiki!
 
 Redux State Shape 
 
-* store = {
-  session: {},
-  spots: {
-    spotId: {
-      spotData,
-    },
-    avgRating,
-    previewImage,
-  },
-  bookings: {
-    bookingId: {
-      bookingData,
-      userData,
-    }
-  },
-  reviews: {
-    reviewId: {
-      reviewData,
-      userData,
-    }
-  }
-}
+`store = {`
+  `session: {},`
+  `spots: {`
+    `spotId: {`
+      `spotData,`
+    `},`
+    `avgRating,`
+    `previewImage,`
+  `},`
+  `bookings: {`
+    `bookingId: {`
+      `bookingData,`
+      `userData,`
+    `}`
+  `},`
+  `reviews: {`
+    `reviewId: {`
+      `reviewData,`
+      `userData,`
+    `}`
+  `}`
+`}`
 
 
 
