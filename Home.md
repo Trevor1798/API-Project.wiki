@@ -5,43 +5,43 @@ Welcome to the API-Project wiki!
 
 Redux State Shape 
 
-``{ 
-store = {
-  session: {},
-  spots: {
-    spotId: {
-      spotData,
-    },
-    avgRating,
-    previewImage,
-  },
-  bookings: {
-    bookingId: {
-      bookingData,
-      userData,
-    }
-  },
-  reviews: {
-    reviewId: {
-      reviewData,
-      userData,
-    }
-  }
-}
-}``
+> ``{ 
+> store = {
+>   session: {},
+>   spots: {
+>     spotId: {
+>       spotData,
+>     },
+>     avgRating,
+>     previewImage,
+>   },
+>   bookings: {
+>     bookingId: {
+>       bookingData,
+>       userData,
+>     }
+>   },
+>   reviews: {
+>     reviewId: {
+>       reviewData,
+>       userData,
+>     }
+>   }
+> }
+> }``
 
 
 created one slice of state per spots, bookings, and reviews. Spots should include spotData, avgRating and previewImage. The other features follow similar principles.
 
              
   
-Features List: 
-Feature: Spots - Required 1st feature with Full CRUD
-Feature: Bookings
-Feature: Reviews
-Feature: Favorites
-Bonus: Spots search
-Bonus: Messaging
-Bonus: User/host profiles
-Bonus: AWS Upload
-Bonus: Google Maps on search
+1. Features List: 
+1. Feature: Spots - Required 1st feature with Full CRUD
+1. Feature: Bookings
+1. Feature: Reviews
+1. Feature: Favorites
+1. Bonus: Spots search
+1. Bonus: Messaging
+1. Bonus: User/host profiles
+1. Bonus: AWS Upload
+1. Bonus: Google Maps on search
