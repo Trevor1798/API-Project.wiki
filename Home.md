@@ -5,39 +5,28 @@ Welcome to the API-Project wiki!
 
 Redux State Shape 
 store = {
-   session: {},
-      spots: {
+    session: {},
+    spots: {
         spotId: {
-            ...spotData,
-         },
-           avgRating
-           previewImage: {
-            images : {
-                  imageId: {
-                       imgUrl
-         }
-        }
-       } 
-     } ,
-       bookings: {
-          bookingId: {
-              ...bookingData: 
-               ...userData,
-               ...spotData,
-               ...reviewData
-          },
-        reviews: {
-            reviewId: {
-               ...reviewData:
-                ...userData,
-                 ...spotData,
-                 ...bookingData,
-              },
-
-               images: {
-                  imageId: {
-                       imgurl
-         },
+            spotData,
+            reviews:{
+                reviewId: {
+                        reviewData,
+                        user: {userData for who reviewed}
+                    }
+            },
+            images: {normalizedImageData}
+        },
+        optionalOrderedList: []
+    }
+    bookings: {
+        bookingId: {
+            bookingData,
+            user: {userData of user that booked}.
+            spot: {spotData for the booking}
+        },
+        optionalOrderedList: []
+    }
 }
 
 created one slice of state per spots, bookings, and reviews. Spots should include spotData, avgRating and previewImage. The other features follow similar principles.
