@@ -28,7 +28,7 @@ store = {
     }
   }
 }
-}``
+}
 
 
 created one slice of state per spots, bookings, and reviews. Spots should include spotData, avgRating and previewImage. The other features follow similar principles.
