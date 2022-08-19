@@ -38,6 +38,5 @@ created one slice of state per spots, bookings, and reviews. Spots should includ
 
              
 2 MVP FEATURES  
-1. Features List: 
 1. Feature: Spots - Required 1st feature with Full CRUD
 1. Feature: Bookings
