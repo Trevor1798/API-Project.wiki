@@ -37,14 +37,7 @@ Redux State Shape
 created one slice of state per spots, bookings, and reviews. Spots should include spotData, avgRating and previewImage. The other features follow similar principles.
 
              
-  
+2 MVP FEATURES  
 1. Features List: 
 1. Feature: Spots - Required 1st feature with Full CRUD
 1. Feature: Bookings
-1. Feature: Reviews
-1. Feature: Favorites
-1. Bonus: Spots search
-1. Bonus: Messaging
-1. Bonus: User/host profiles
-1. Bonus: AWS Upload
-1. Bonus: Google Maps on search
